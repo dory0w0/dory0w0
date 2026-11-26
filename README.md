@@ -1,10 +1,5 @@
 17 year old dude
 
-
-
-
-  [![Discord](https://img.shields.io/badge/Discord-dory_theskinwalkerr-5865F2?logo=discord&logoColor=white&style=flat-square)](https://discord.com)  
-    [![Spotify](https://img.shields.io/badge/Spotify-dory__theskinwalkerr-1DB954?logo=spotify&logoColor=white&style=flat-square)](https://open.spotify.com/user/31ovvajd2m7r6a7o4udpxkurt6ee)     
   [![Steam](https://img.shields.io/badge/Steam-spaghetti-1b2838?logo=steam&logoColor=white&style=flat-square)](https://steamcommunity.com/profiles/76561198793795692/)
 
 
