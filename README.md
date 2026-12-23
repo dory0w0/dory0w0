@@ -1,6 +1,6 @@
 17 year old dude
 
-  [![Steam](https://img.shields.io/badge/Steam-spaghetti-1b2838?logo=steam&logoColor=white&style=flat-square)](https://steamcommunity.com/profiles/76561198793795692/)
+[![Discord](https://shields.io)](https://discord.com)
 
 
 
