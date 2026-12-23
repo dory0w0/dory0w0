@@ -1,7 +1,5 @@
 17 year old dude
 
-[![Discord](https://shields.io)](https://discord.com)
-
 
 
 <!--
